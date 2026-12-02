@@ -14,4 +14,4 @@ jobs:
       - name: Log in with GitHub OIDC
         run: ./mcp-publisher login github-oidc
       - name: Mark the offline bundle deprecated
-        run: ./mcp-publisher status --status deprecated --message "Retired offline snapshot. Use the remote server app.snapstock/mcp (https://snapstock.app/mcp)." --all-versions io.github.sorndotdev/snapstock-mcp
+        run: echo y | ./mcp-publisher status --status deprecated --message "Retired offline snapshot. Use the remote server app.snapstock/mcp (https://snapstock.app/mcp)." --all-versions io.github.sorndotdev/snapstock-mcp
